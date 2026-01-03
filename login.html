@@ -1,0 +1,65 @@
+<head>
+  <title>Corona Information — Login</title>
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+  <div class="topbar" aria-hidden="true"></div>
+  <header>
+    <div class="logo" aria-hidden="true"></div>
+    <div class="title">
+      <h1>Corona Information</h1>
+      <p>Secure access for verified users</p>
+    </div>
+  </header>
+  <main class="container">
+    <section class="card" aria-labelledby="login-title">
+      <h2 id="login-title">Login</h2>
+      <p class="sub">Enter your credentials to manage updates.</p>
+      <form id="loginForm" action="/login" method="post" novalidate>
+        <div class="field">
+          <label for="username">Username or email</label>
+          <input
+            class="input"
+            type="text"
+            id="username"
+            name="username"
+            autocomplete="username"
+            required
+          />
+        </div>
+        <div class="field password-wrap">
+          <label for="password">Password</label>
+          <input
+            class="input"
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Your secure password"
+            autocomplete="current-password"
+            required
+          />
+          <button type="button" class="toggle" id="togglePwd">Show</button>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" type="submit" id="submitBtn">Login</button>
+          <a href="/forgot" class="link">Forgot password?</a>
+        </div>
+      </form>
+    </section>
+  </main>
+  <script>
+    const pwd = document.getElementById('password');
+    const toggle = document.getElementById('togglePwd');
+    toggle.addEventListener('click', () => {
+      const isPwd = pwd.type === 'password';
+      pwd.type = isPwd ? 'text' : 'password';
+      toggle.textContent = isPwd ? 'Hide' : 'Show';
+    });
+    const form = document.getElementById('loginForm');
+    form.addEventListener('submit', function(e) {
+      e.preventDefault(); 
+      window.location.href = "index.html"; 
+    });
+  </script>
+</body>
+</html>

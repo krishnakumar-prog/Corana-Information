@@ -1,0 +1,52 @@
+{    margin: 0; 
+    padding: 0; 
+    box-sizing: 
+    border-box; 
+}
+body {
+  background: #dbdfe6;
+  color: #1a4444;
+}
+.krishna {
+  background: #be703b;
+  color: #fff;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.navanee {
+  text-align: center;
+  padding: 40px 20px;
+  background: #0e092b;
+  color: #fff;
+}
+.container {
+  width: 80%;
+  margin: 20px auto;
+}
+.grid1 {
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  background-color: #f3a041;
+}
+.c1 {
+  background: #ecf0f1;
+  padding: 15px;
+  border-radius: 6px;
+  text-align: center;
+}
+.c2 {
+  background: #ecf0f1;
+  padding: 15px;
+  border-radius: 6px;
+  text-align: center;
+}
+.grid2{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  background-color: #e09017e1;
+}
